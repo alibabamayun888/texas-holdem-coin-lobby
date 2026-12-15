@@ -1,4 +1,8 @@
-# Texas Hold'em Coin Lobby｜德州金幣大廳與積分大廳原始碼
+# Texas Hold'em Coin Lobby｜德州撲克金幣大廳與積分大廳源碼｜Unity + C++
+
+**德州撲克金幣大廳與積分大廳源碼** — 包含 Unity 用戶端、C++ 遊戲伺服器、6 種撲克玩法（經典德州、AOF、6+ 短牌、SNG、MTT、俱樂部模式），以及商城、社交和營運活動等功能模組。
+
+**Texas Hold'em Coin Lobby** — A poker coin lobby and points lobby source code project with Unity client, C++ game server, 6 poker game modes, shop, social and operational activity modules.
 
 [簡體中文](README.md) | [English](README.en.md) | [繁體中文](README.zh-TW.md)
 
@@ -9,7 +13,7 @@
   <img src="https://img.shields.io/badge/Platform-iOS%20%7C%20Android-blueviolet?style=flat-square" alt="iOS 與 Android 客戶端">
 </p>
 
-**Texas Hold'em Coin Lobby** 是一套德州撲克金幣大廳與積分大廳原始碼，包含 Unity 客戶端、C++ 遊戲服務端、6 種撲克玩法，以及商城、社交與營運活動等功能模組。
+
 
 ## 目錄
 
