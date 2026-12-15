@@ -1,8 +1,6 @@
 # Texas Hold'em Coin Lobby｜德州扑克金币大厅与积分大厅源码｜Unity + C++
 
-**德州扑克金币大厅与积分大厅源码** — 包含 Unity 客户端、C++ 游戏服务端、6 种扑克玩法（经典德州、AOF、6+ 短牌、SNG、MTT、俱乐部模式），以及商城、社交和运营活动等功能模块。
 
-**Texas Hold'em Coin Lobby** — A poker coin lobby and points lobby source code project with Unity client, C++ game server, 6 poker game modes, shop, social and operational activity modules.
 
 [简体中文](README.md) | [English](README.en.md) | [繁體中文](README.zh-TW.md)
 
@@ -13,7 +11,9 @@
   <img src="https://img.shields.io/badge/Platform-iOS%20%7C%20Android-blueviolet?style=flat-square" alt="iOS 与 Android 客户端">
 </p>
 
-**Texas Hold'em Coin Lobby** 是一套德州扑克金币大厅与积分大厅源码，包含 Unity 客户端、C++ 游戏服务端、6 种扑克玩法，以及商城、社交和运营活动等功能模块。
+**德州扑克金币大厅与积分大厅源码** — 包含 Unity 客户端、C++ 游戏服务端、6 种扑克玩法（经典德州、AOF、6+ 短牌、SNG、MTT、俱乐部模式），以及商城、社交和运营活动等功能模块。
+
+**Texas Hold'em Coin Lobby** — A poker coin lobby and points lobby source code project with Unity client, C++ game server, 6 poker game modes, shop, social and operational activity modules.
 ## 相关搜索
 
 德州扑克金币大厅源码 · 德州积分大厅 · 德州源码 · Unity 德州扑克 · C++ 棋牌服务端 · AOF 全押或弃牌 · 6+ 短牌德州 · SNG 单桌锦标赛 · MTT 多桌锦标赛 · 俱乐部模式
