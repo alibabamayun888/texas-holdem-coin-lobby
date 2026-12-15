@@ -1,4 +1,8 @@
-# Texas Hold'em Coin Lobby Source Code
+# Texas Hold'em Coin Lobby | Poker Coin Lobby & Points Lobby Source Code | Unity + C++
+
+**Texas Hold'em Coin Lobby** — A poker coin lobby and points lobby source code project with Unity client, C++ game server, and 6 poker game modes (No-Limit Hold'em, AOF, 6+ Short Deck, SNG, MTT, Club Mode), plus shop, social and operational activity modules.
+
+**Texas Hold'em Coin Lobby** is designed for game developers, researchers and learners interested in poker game systems.
 
 [简体中文](README.md) | [English](README.en.md) | [繁體中文](README.zh-TW.md)
 
@@ -9,7 +13,13 @@
   <img src="https://img.shields.io/badge/Platform-iOS%20%7C%20Android-blueviolet?style=flat-square" alt="iOS and Android clients">
 </p>
 
-**Texas Hold'em Coin Lobby** is a poker coin and points lobby source-code project. It includes a Unity client, a C++ game server, six poker modes, social features, a shop, and live-operations modules.
+verview · Gameplay · System Features · Operations · Architecture · Quick Start · [Related Searches](#related-searches)
+
+---
+
+## Related Searches
+
+Texas Hold'em coin lobby source code · Poker coin lobby · Points lobby source code · Unity poker game · C++ game server · All-in or Fold · Short Deck poker · SNG tournament · MTT tournament · Club mode
 
 ## Contents
 
@@ -187,7 +197,9 @@ This project uses a custom license:
 - **Commercial use:** separate commercial authorization is required
 
 This software is provided for learning, research, and demonstration purposes only. Commercial use requires a separate license agreement.
+## Keywords
 
+Texas Hold'em, Poker Coin Lobby, Points Lobby, Unity Poker Game, C++ Game Server, All-in or Fold, Short Deck, SNG, MTT, Club Mode, Poker Source Code
 ## Contact
 
 | Channel | Contact |
